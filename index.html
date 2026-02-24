@@ -1,0 +1,1083 @@
+<html lang="en-us">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+  <title>
+   Fancade
+  </title>
+  <meta content="Unlock a world of games! Or make your own?" name="description"/>
+  <meta content="article" property="og:type"/>
+  <meta content="https://www.fancade.com/images/fancade.jpg" property="og:image"/>
+  <meta content="https://play.fancade.com//" property="og:url"/>
+  <meta content="Unlock a world of games! Or make your own?" property="og:title"/>
+  <meta content="Fancade is a huge collection of simple games. Play them instantly, or make your own game using drag-n-drop building blocks!" property="og:description"/>
+  <meta content="349793526803234" property="fb:app_id"/>
+  <meta content="summary" name="twitter:card"/>
+  <link href="https://www.fancade.com/images/fancade.jpg" rel="shortcut icon" sizes="256x256"/>
+  <link href="https://www.fancade.com/images/fancade.jpg" rel="apple-touch-icon" sizes="256x256"/>
+  <link href="https://www.fancade.com/images/fancade.jpg" rel="icon" sizes="256x256" type="image/png"/>
+  <meta content="fancade" name="fancade:guid"/>
+  <meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport"/>
+  <link href="css/fancade.css" rel="stylesheet"/>
+  <link href="/webapp/favicon.ico" rel="icon"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="css/css2" rel="stylesheet"/>
+  <script async="" src="js/client.js" type="text/javascript">
+  </script>
+  <script async="" src="js/cmp2.js" type="text/javascript">
+  </script>
+  <script async="" src="js/choice.js" type="text/javascript">
+  </script>
+  <script src="js/poki-sdk.js">
+  </script>
+  <script crossorigin="anonymous" src="js/poki-sdk-core-bd98ea96bdda1ccbe92f4243542e43d205c15cfb.js" type="text/javascript">
+  </script>
+  <!-- This is the static HTML file served from fancade1 -->
+  <!-- InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+  <script async="true" type="text/javascript">
+   (function() {
+    var host = window.location.hostname;
+    var element = document.createElement('script');
+    var firstScript = document.getElementsByTagName('script')[0];
+    var url = 'https://cmp.inmobi.com'
+      .concat('/choice/', 'gzcxYE0cpD4Ds', '/', host, '/choice.js?tag_version=V3');
+    var uspTries = 0;
+    var uspTriesLimit = 3;
+    element.async = true;
+    element.type = 'text/javascript';
+    element.src = url;
+
+    firstScript.parentNode.insertBefore(element, firstScript);
+
+    function makeStub() {
+      var TCF_LOCATOR_NAME = '__tcfapiLocator';
+      var queue = [];
+      var win = window;
+      var cmpFrame;
+
+      function addFrame() {
+        var doc = win.document;
+        var otherCMP = !!(win.frames[TCF_LOCATOR_NAME]);
+
+        if (!otherCMP) {
+          if (doc.body) {
+            var iframe = doc.createElement('iframe');
+
+            iframe.style.cssText = 'display:none';
+            iframe.name = TCF_LOCATOR_NAME;
+            doc.body.appendChild(iframe);
+          } else {
+            setTimeout(addFrame, 5);
+          }
+        }
+        return !otherCMP;
+      }
+
+      function tcfAPIHandler() {
+        var gdprApplies;
+        var args = arguments;
+
+        if (!args.length) {
+          return queue;
+        } else if (args[0] === 'setGdprApplies') {
+          if (
+            args.length > 3 &&
+            args[2] === 2 &&
+            typeof args[3] === 'boolean'
+          ) {
+            gdprApplies = args[3];
+            if (typeof args[2] === 'function') {
+              args[2]('set', true);
+            }
+          }
+        } else if (args[0] === 'ping') {
+          var retr = {
+            gdprApplies: gdprApplies,
+            cmpLoaded: false,
+            cmpStatus: 'stub'
+          };
+
+          if (typeof args[2] === 'function') {
+            args[2](retr);
+          }
+        } else {
+          if(args[0] === 'init' && typeof args[3] === 'object') {
+            args[3] = Object.assign(args[3], { tag_version: 'V3' });
+          }
+          queue.push(args);
+        }
+      }
+
+      function postMessageEventHandler(event) {
+        var msgIsString = typeof event.data === 'string';
+        var json = {};
+
+        try {
+          if (msgIsString) {
+            json = JSON.parse(event.data);
+          } else {
+            json = event.data;
+          }
+        } catch (ignore) {}
+
+        var payload = json.__tcfapiCall;
+
+        if (payload) {
+          window.__tcfapi(
+            payload.command,
+            payload.version,
+            function(retValue, success) {
+              var returnMsg = {
+                __tcfapiReturn: {
+                  returnValue: retValue,
+                  success: success,
+                  callId: payload.callId
+                }
+              };
+              if (msgIsString) {
+                returnMsg = JSON.stringify(returnMsg);
+              }
+              if (event && event.source && event.source.postMessage) {
+                event.source.postMessage(returnMsg, '*');
+              }
+            },
+            payload.parameter
+          );
+        }
+      }
+
+      while (win) {
+        try {
+          if (win.frames[TCF_LOCATOR_NAME]) {
+            cmpFrame = win;
+            break;
+          }
+        } catch (ignore) {}
+
+        if (win === window.top) {
+          break;
+        }
+        win = win.parent;
+      }
+      if (!cmpFrame) {
+        addFrame();
+        win.__tcfapi = tcfAPIHandler;
+        win.addEventListener('message', postMessageEventHandler, false);
+      }
+    };
+
+    makeStub();
+
+    var uspStubFunction = function() {
+      var arg = arguments;
+      if (typeof window.__uspapi !== uspStubFunction) {
+        setTimeout(function() {
+          if (typeof window.__uspapi !== 'undefined') {
+            window.__uspapi.apply(window.__uspapi, arg);
+          }
+        }, 500);
+      }
+    };
+
+    var checkIfUspIsReady = function() {
+      uspTries++;
+      if (window.__uspapi === uspStubFunction && uspTries < uspTriesLimit) {
+        console.warn('USP is not accessible');
+      } else {
+        clearInterval(uspInterval);
+      }
+    };
+
+    if (typeof window.__uspapi === 'undefined') {
+      window.__uspapi = uspStubFunction;
+      var uspInterval = setInterval(checkIfUspIsReady, 6000);
+    }
+  })();
+  </script>
+  <!-- End InMobi Choice. Consent Manager Tag v3.0 (for TCF 2.2) -->
+  <style type="text/css">
+   .qc-cmp-button.qc-cmp-secondary-button:hover {    background-color: #368bd6 !important;    border-color: transparent !important;  }  .qc-cmp-button.qc-cmp-secondary-button:hover {    color: #ffffff !important;  }  .qc-cmp-button.qc-cmp-secondary-button {    color: #368bd6 !important;  }  .qc-cmp-button.qc-cmp-secondary-button {    background-color: #eee !important;    border-color: transparent !important;  }
+  </style>
+  <style>
+   .m8FXBR {
+	overflow: hidden;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 99999;
+}
+
+.m8FXBR.t_E9eW {
+	position: fixed;
+}
+
+.nAM_hf {
+	background: #000;
+	backdrop-filter: blur(10px);
+
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	opacity: 0;
+	transition: opacity 0.5s ease-in-out;
+}
+
+.qmpUYt {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+}
+
+.qmpUYt.qWB0AN {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	z-index: 99999;
+	cursor: pointer;
+}
+
+.aPwh82 {
+	position: absolute;
+	z-index: 9999;
+	top: 0;
+
+	padding-top: 10%;
+	width: 100%;
+	height: 100%;
+	text-align: center;
+	color: #FFF;
+
+	font: 700 15pt 'Arial', sans-serif;
+	font-weight: bold;
+	letter-spacing: 1px;
+	transition: 0.1s ease-in-out;
+	line-height: 1em;
+
+	display: none;
+}
+
+.qQtYdx {
+    background: rgba(0, 43, 80, 0.5);
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+	z-index: 11;
+}
+
+.PBq_cb {
+	cursor:pointer;
+	width: 100%;
+	height: 100%;
+	z-index: 10;
+}
+
+.PBq_cb:hover .qQtYdx {
+		background: rgba(0, 43, 80, 0.7);
+	}
+
+.o_W9J9 {
+	position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 12;
+}
+
+.o_W9J9:before {
+		content: '';
+		position: absolute;
+		width: 100px;
+		height: 100px;
+		display: block;
+		border: 2px solid #fff;
+		border-radius: 50%;
+		-webkit-user-select: none;
+		   -moz-user-select: none;
+		        user-select: none;
+		background-color: rgba(0, 0, 0, 0.6);
+		transition: background-color 0.5s ease;
+		animation: 1s linear infinite vCajRE;
+		z-index: 12;
+	}
+
+.o_W9J9:after {
+		content: '';
+		position: absolute;
+		display: block;
+		box-sizing: border-box;
+		border-color: transparent transparent transparent #fff;
+		border-style: solid;
+		border-width: 26px 0 26px 40px;
+		pointer-events: none;
+		animation: 1s linear infinite vCajRE;
+		left: 6px;
+		z-index: 12;
+	}
+
+@keyframes vCajRE {
+	0% {
+		transform: translate(-50%, -50%) scale(0.95);
+	}
+	70% {
+		transform: translate(-50%, -50%) scale(1.1);
+	}
+	100% {
+		transform: translate(-50%, -50%) scale(0.95);
+	}
+}
+
+.mRoqOt {
+	background: #B8C7DD;
+	width: 100%;
+	height: 5px;
+	position: absolute;
+	bottom: 0;
+	z-index: 9999;
+}
+
+._p4ryH {
+	position:relative;
+	bottom:0px;
+	background: #009CFF;
+	height: 100%;
+	width: 0%;
+	transition: width 0.5s;
+	transition-timing-function: linear;
+}
+
+.LI2Nug {
+	bottom: 10px;
+	position: absolute;
+	left: 10px;
+	z-index: 9999;
+	color: #FFF;
+	font: 700 9pt 'Arial', sans-serif;
+	filter: drop-shadow(0 0 0.2rem black);
+}
+
+.pkttBY {
+	display: block;
+	pointer-events: auto;
+}
+
+.pkttBY .nAM_hf {
+		opacity: 1;
+	}
+
+.Q94dIO {
+	display: none;
+	pointer-events: none;
+}
+  </style>
+  <style>
+   .FjjCJP {
+  overflow: hidden;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease-in-out;
+  opacity: 0;
+  --dur: 2133ms;
+  --errorDur: 500ms;
+  --size: 60px;
+  --barSize: 200px;
+  pointer-events: none;
+}
+/* from 1031px width game player to large desktop fullscreen */
+@media (min-width: 1031px) {
+  .FjjCJP {
+    --size: 72px;
+    --barSize: 280px;
+  }
+}
+
+.GsO7De {
+  position: absolute;
+  width: var(--size); height: var(--size);
+}
+
+.GsO7De path,.GsO7De g { fill: #fff; }
+
+.GsO7De .frame1,.GsO7De .frame2,.GsO7De .frame3,.GsO7De .frame4 { opacity: 0; will-change: opacity; }
+
+.GsO7De .frame1 { animation: Wp_s2_ var(--dur) steps(1, end) infinite; }
+
+.GsO7De .frame2 { animation: YCGD0t var(--dur) steps(1, end) infinite; }
+
+.GsO7De .frame3 { animation: uJR22D var(--dur) steps(1, end) infinite; }
+
+.GsO7De .frame4 { animation: cI9czW var(--dur) steps(1, end) infinite; }
+
+.GsO7De {
+
+  animation: vULq29 var(--dur) both infinite;
+}
+
+.khQs_o {
+  position: absolute;
+  width: var(--size); height: var(--size);
+  transform: translateY(-19px);
+}
+
+.khQs_o .frame1,.khQs_o .frame2,.khQs_o .frame3 { opacity: 0; will-change: opacity; }
+
+.khQs_o .frame1 { animation: iusfI7 var(--errorDur) steps(1, end) 1; }
+
+.khQs_o .frame2 { animation: iusfI7 var(--errorDur) steps(1, end) 1; animation-delay: calc(var(--errorDur) / 3); }
+
+.khQs_o .frame3 { animation: vwMEal var(--errorDur) steps(1, end) 1 forwards; }
+
+.khQs_o path,.khQs_o g { fill: #fff; }
+
+@media (min-width: 1031px) {
+  .khQs_o {
+    transform: translateY(-23px);
+  }
+}
+
+@property --progress {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+.IaCzLs {
+  width: var(--barSize);
+  --progress: 0;
+  height: 8px;
+  background: rgba(255,255,255,0.5);
+  position: relative;
+  transform: translateY(var(--size));
+  animation: Z9_n3_ 15000ms forwards;
+}
+
+.IaCzLs::after {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: calc(var(--progress) * 100%);
+    background: #fff;
+  }
+
+.zANqA4 {
+  position: absolute;
+  background: var(--image-url) no-repeat center;
+  width: var(--size); height: var(--size);
+  filter: invert(1);
+  opacity: 0;
+  transform-origin: center bottom;
+  animation: lErRGR var(--dur) both infinite;
+}
+
+.nU7255 {
+  display: none;
+}
+
+@keyframes Wp_s2_ {
+  0%, 7.811% { opacity: 1; }
+  7.812%, 100% { opacity: 0; }
+}
+
+@keyframes YCGD0t {
+  7.812% { opacity: 1; }
+  15.624% { opacity: 0; }
+}
+
+@keyframes uJR22D {
+  15.624% { opacity: 1; }
+  23.437% { opacity: 0; }
+}
+
+@keyframes cI9czW {
+  0%, 23.437% { opacity: 0; }
+  23.438%, 100% { opacity: 1; }
+}
+
+@keyframes iusfI7 {
+  0%, 33.333% { opacity: 1; }
+  33.334%, 100% { opacity: 0; }
+}
+@keyframes vwMEal {
+  0%, 66.666% { opacity: 0; }
+  66.667%, 100% { opacity: 1; }
+}
+
+@keyframes Z9_n3_ {
+  0% { --progress: 0; }
+  6.667% { --progress: 0.3; }
+  13.333% { --progress: 0.5; }
+  20.000% { --progress: 0.65; }
+  100% { --progress: 0.95; }
+}
+
+@keyframes vULq29 {
+  /* intro */
+  0% {
+    opacity: 0;
+    transform:
+      translate(0px, 0px)
+      translateY(50%)
+      scale(1.21, .44) rotate(0deg)
+      translateY(-50%);
+  }
+  6.250%  { animation-timing-function: cubic-bezier(.167, .167, .833, .833); opacity: 1; }
+
+  3.125%  {
+    animation-timing-function: cubic-bezier(.612, 0, .667, 1);
+    transform:
+      translate(0px, 0px)
+      translateY(50%)
+      scale(1.21, .44) rotate(0deg)
+      translateY(-50%);
+  }
+  9.375% {
+    animation-timing-function: cubic-bezier(.612, 0, .167, 1);
+    transform:
+      translate(0px, 0px)
+      translateY(50%)
+      scale(.935, 1.21) rotate(0deg)
+      translateY(-50%);
+  }
+  15.625% {
+    transform:
+      translate(0px, 0px)
+      translateY(50%)
+      scale(1, 1) rotate(0deg)
+      translateY(-50%);
+  }
+
+  /* base spin  */
+  25.000% {
+    animation-timing-function: cubic-bezier(.167, .167, .833, .833);
+    transform: translate(0px, 0px) scale(1, 1) rotate(0deg);
+    opacity: 1;
+  }
+  39.062% {
+    transform: translate(0px, 0px) scale(1, 1) rotate(180deg);
+  }
+
+  /* step to bobbing track */
+  39.063% {
+    animation-timing-function: cubic-bezier(.707, 0, .333, 1);
+    transform:
+      translate(0px, -100%)
+      translateY(50%)
+      scale(1, 1) rotate(180deg)
+      translateY(-50%);
+  }
+
+  /* middle scale waypoints */
+  46.875% {
+    animation-timing-function: cubic-bezier(.333, 0, .333, 1);
+    transform:
+      translate(0px, -27.8%)
+      translateY(50%)
+      scale(1.667, 0.278) rotate(180deg)
+      translateY(-50%);
+  }
+  50.000% {
+    animation-timing-function: cubic-bezier(.862, 0, .854, 1);
+    transform:
+      translate(0px, -70.6%)
+      translateY(50%)
+      scale(1.294, 0.706) rotate(180deg)
+      translateY(-50%);
+  }
+  54.688% {
+    animation-timing-function: cubic-bezier(.333, .509, .333, .889);
+    transform:
+      translate(0px, -150%)
+      translateY(50%)
+      scale(0.611, 1.5) rotate(180deg)
+      translateY(-50%);
+  }
+  57.813% {
+    animation-timing-function: cubic-bezier(1, 0, .51);
+    transform:
+      translate(0px, -188.3%)
+      translateY(50%)
+      scale(0.850, 1.183) rotate(180deg)
+      translateY(-50%);
+  }
+  65.625% {
+    transform:
+      translate(0px, -111.1%)
+      translateY(50%)
+      scale(1.050, 0.911) rotate(180deg)
+      translateY(-50%);
+  }
+  62.500% {
+    animation-timing-function: cubic-bezier(.707, 0, .333, 1);
+    transform:
+      translate(0px, -105%)
+      translateY(50%)
+      scale(1.117, 0.750) rotate(180deg)
+      translateY(-50%);
+  }
+  71.875% {
+    transform:
+      translate(0px, 0px)
+      translateY(50%)
+      scale(1.0, 1.0) rotate(180deg)
+      translateY(-50%);
+  }
+
+  /* Y bob & fade */
+  60.938% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); opacity: 1; }
+  67.188%, 100% { opacity: 0; }
+}
+
+
+@keyframes lErRGR {
+  /* intro */
+  0.00% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -50%) scale(1, 1); opacity: 0.67; }
+  1.563% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, 0px) scale(1.429, 0.531) }
+  3.125% { opacity: 0; }
+  4.688% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, 0px) scale(1, 1) }
+
+  /* opacity 0→1→1→0 (scaled to 2s) */
+  /* merged with scale frames below 
+  62.500% { animation-timing-function: cubic-bezier(.167,.167,.833,.833); opacity: 0; }
+  */
+  67.188% { animation-timing-function: cubic-bezier(.167,.167,.833,.833); opacity: 1; }
+
+  
+  /* scale */
+  62.500% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -40%) scale(1, 1); opacity: 0; }
+  70.313% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, 0px) scale(1.427, 0.533) }
+  79.688% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -40%) scale(0.490, 1.571) }
+  89.063% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -80%) scale(1, 1) }
+  98.438% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -60%) scale(1, 1) }
+  100.00% { animation-timing-function: cubic-bezier(.862, 0, .854, 1); transform: translate(0px, -50%) scale(1, 1); opacity: 0.67; }
+
+  /* position */
+  /* merged in with scale keyframes above for performance */
+
+
+  98.438% { animation-timing-function: cubic-bezier(.167,.167,.833,.833); opacity: 1; }
+  /* merged with scale frames above
+  100.00% { opacity: 0; }
+  */
+}
+
+.HvnqCV {
+    height: 128px;
+    width: 128px;
+    --scale: 0.32;
+    --scaledOffsetX: -32px;
+    --scaledOffsetY: -32px;
+    position: absolute;
+    transform: translate(-32px, -32px) scale(0.32);
+    transform: translate(var(--scaledOffsetX), var(--scaledOffsetY)) scale(var(--scale));
+    background-position: 0 50%;
+    background-size: auto 100%;
+    background-image: url(https://a.poki-cdn.com/sdk/sparkle-10-frame-128x.png);
+    opacity: 0;
+    animation: fHRqNn var(--dur) linear infinite both;
+}
+
+.HvnqCV:nth-of-type(1) {
+      --scaledOffsetX: -50px;
+    }
+
+.IzVgTg {
+    --scaledOffsetX: -52px;
+    --scaledOffsetY: 33px;
+}
+
+.GZhz6A {
+    --scaledOffsetX: 33px;
+    --scaledOffsetY: 45px;
+    animation-delay: 80ms;
+}
+
+.EZrx7j {
+    --scaledOffsetX: 61px;
+    --scaledOffsetY: -8px;
+    animation-delay: 160ms;
+}
+
+.bjjAlE {
+    --scaledOffsetX: 45px;
+    --scaledOffsetY: -43px;
+    animation-delay: 200ms;
+}
+
+.gS0QSy {
+    --scaledOffsetX: -44px;
+    --scaledOffsetY: -54px;
+    animation-delay: 200ms;
+}
+
+@media (min-width: 1031px) {
+  .HvnqCV {
+    --scale: 0.38;
+  }
+
+  .IzVgTg {
+      --scaledOffsetX: -61px;
+      --scaledOffsetY: 39px;
+  }
+
+  .GZhz6A {
+      --scaledOffsetX: 40px;
+      --scaledOffsetY: 54px;
+  }
+
+  .EZrx7j {
+      --scaledOffsetX: 74px;
+      --scaledOffsetY: -9px;
+  }
+
+  .bjjAlE {
+      --scaledOffsetX: 53px;
+      --scaledOffsetY: -51px;
+  }
+
+  .gS0QSy {
+      --scaledOffsetX: -52px;
+      --scaledOffsetY: -65px;
+  }
+}
+
+@keyframes fHRqNn {
+  0%, 60.1874% {
+    opacity: 0;
+    background-position: 0 0;
+  }
+  60.1875% {
+    opacity: 1;
+    background-position: 0 0;
+    animation-timing-function: steps(10, end);
+  }
+  88.3125% {
+    opacity: 1;
+    background-position: -1280px 0;
+    animation-timing-function: linear;
+  }
+  88.3126% {
+    opacity: 0;
+  }
+
+  95.313%,
+  100% {
+    opacity: 0;
+    background-position: -1280px 0;
+  }
+}
+
+.NtgiXM {
+    opacity: 1;
+		animation: NtgiXM .8s steps(10) forwards;
+}
+
+@keyframes NtgiXM {
+  0% {
+    opacity: 1;
+  }
+  99.999% {
+    opacity: 1;
+		background-position: -1280px;
+	}
+  100% {
+    opacity: 0;
+  }
+}
+
+.c_zPyG {
+  position: absolute;
+  width: 100px;
+  height: 30px;
+  background: url('https://a.poki-cdn.com/sdk/oops-icon.svg') no-repeat center;
+  background-size: contain;
+  filter: invert(1);
+  transform: translateY(72px);
+}
+  </style>
+  <style>
+   canvas{
+		touch-action: none;
+		-webkit-touch-callout: none;
+		-webkit-user-select: none;
+		-moz-user-select: none;
+		-ms-user-select: none;
+		user-select: none;
+	}
+  </style>
+  <style>
+   undefined
+  </style>
+  <script id="__tcfapiuiscript" src="js/cmp2ui-en.js" type="text/javascript">
+  </script>
+  <style data-s="" qc-data-emotion="css-global">
+  </style>
+  <style data-s="" qc-data-emotion="css">
+  </style>
+  <script async="" src="js/gpt.js" type="text/javascript">
+  </script>
+  <script async="" src="js/ima3.js" type="text/javascript">
+  </script>
+  <script async="" src="js/prebid_1770653039.js" type="text/javascript">
+  </script>
+  <script async="" src="js/apstag.js" type="text/javascript">
+  </script>
+  <meta content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ==" http-equiv="origin-trial"/>
+  <meta content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ==" http-equiv="origin-trial"/>
+  <meta content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9" http-equiv="origin-trial"/>
+  <meta content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9" http-equiv="origin-trial"/>
+  <meta content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9" http-equiv="origin-trial"/>
+  <script async="" src="js/pubads_impl.js">
+  </script>
+  <link href="https://securepubads.g.doubleclick.net/pagead/managed/dict/m202602240101/gpt" rel="compression-dictionary"/>
+  <script async="async" src="js/e32f1423-28bc-43ed-8ab0-5ae6b4449cf8" type="text/javascript">
+  </script>
+  <meta content="A9AxgGSwmnfgzzkyJHILUr3H8nJ/3D+57oAsL4DBt4USlng4jZ0weq+fZtHC/Qwwn6gd4QSa5DzT3OBif+kXVA0AAAB4eyJvcmlnaW4iOiJodHRwczovL2ltYXNkay5nb29nbGVhcGlzLmNvbTo0NDMiLCJmZWF0dXJlIjoiUHJpdmFjeVNhbmRib3hBZHNBUElzIiwiZXhwaXJ5IjoxNjk1MTY3OTk5LCJpc1RoaXJkUGFydHkiOnRydWV9" http-equiv="origin-trial"/>
+  <meta content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ==" http-equiv="origin-trial"/>
+  <script async="" src="js/t2.js" type="text/javascript">
+  </script>
+ </head>
+ <body id="body">
+  <div class="qc-cmp2-container" data-nosnippet="" id="qc-cmp2-container">
+   <div class="qc-cmp2-main" data-nosnippet="" id="qc-cmp2-main">
+    <div class="qc-cmp-cleanslate css-1or9mrg" height="888">
+     <div aria-label="qc-cmp2-ui" aria-modal="true" class="css-1iyhfft" id="qc-cmp2-ui" role="dialog" tabindex="0">
+      <div class="qc-cmp2-summary-section">
+       <div class="qc-cmp2-consent-info">
+        <div class="qc-cmp2-publisher-logo-container">
+         <figure>
+          <h2>
+           We value your privacy
+          </h2>
+         </figure>
+         <div class="qc-cmp2-summary-info">
+          <div class="">
+           We and our
+           <button class="qc-cmp2-link-inline css-1sjf9qp" mode="link" size="large">
+            partners
+           </button>
+           store and/or access information on a device, such as cookies and process personal data, such as unique identifiers and standard information sent by a device for personalised advertising and content, advertising and content measurement, audience research and services development.  With your permission we and our partners may use precise geolocation data and identification through device scanning. You may click to consent to our and our  970 partners’ processing as described above. Alternatively you may click to refuse to consent or access more detailed information and change your preferences before consenting.  Please note that some processing of your personal data may not require your consent, but you have a right to object to such processing. Your preferences will apply to this website only. You can change your preferences or withdraw your consent at any time by returning to this site and clicking the "Privacy" button at the bottom of the webpage.
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="qc-cmp2-footer qc-cmp2-footer-overlay qc-cmp2-footer-scrolled">
+       <div class="qc-cmp2-summary-buttons">
+        <button class="css-1hy2vtq" mode="secondary" size="large">
+         <span>
+          MORE OPTIONS
+         </span>
+        </button>
+        <button class="css-1hy2vtq" mode="secondary" size="large">
+         <span>
+          DISAGREE
+         </span>
+        </button>
+        <button class="css-47sehv" mode="primary" size="large">
+         <span>
+          AGREE
+         </span>
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <div id="modal_parent">
+   <div id="modal_content">
+    <span id="modal_close_button">
+     ×
+    </span>
+    <div class="modal_inner" id="store_link_modal_content">
+    </div>
+    <div class="modal_inner" id="share_file_modal_content">
+    </div>
+   </div>
+  </div>
+  <div class="emscripten_border" id="canvas_border" style="margin-top: 10px;">
+   <div class="middle center" id="play_content">
+    <div class="edge">
+     <div class="box">
+      <div class="black">
+       <img class="cover" src="images/fancade.jpg"/>
+       <p class="title">
+        Fancade
+       </p>
+       <p class="author">
+        Martin Magni
+       </p>
+      </div>
+     </div>
+    </div>
+    <div id="progress_or_play" style="line-height: 1em;">
+     <p id="terms_p">
+      By playing Fancade you agree to
+      <br/>
+      occasional ads and the
+      <a href="https://www.fancade.com/privacy/" target="_blank">
+       Privacy Policy
+      </a>
+     </p>
+     <a class="overlay_button" href="#" id="play_button" onclick="checkStartGame(); return false;">
+      OK
+     </a>
+    </div>
+    <p class="description">
+     Unlock a world of games! Or make your own?
+    </p>
+   </div>
+   <canvas class="emscripten" height="768" id="canvas" style="border-radius: 20px; width: 1024px; height: 768px;" tabindex="-1" width="1024">
+   </canvas>
+   <div id="gradient" style="left: 448px; width: 1024px; height: 768px; border-radius: 20px;">
+   </div>
+   <div id="webview_content" style="left: 448px; width: 1024px; height: 768px; border-radius: 20px;">
+   </div>
+  </div>
+  <div id="bottom_content" style="display: block;">
+   <div class="center">
+    <br/>
+    <p id="bottom_text" style="display: none;">
+     Play thousands more games in the Fancade app!
+    </p>
+    <a href="https://apps.apple.com/us/app/fancade/id1280404080" target="_blank">
+     <img alt="App Store" class="appstore075" src="images/appstore.png"/>
+    </a>
+    <a href="https://play.google.com/store/apps/details?id=com.martinmagni.fancade" target="_blank">
+     <img alt="Play Store" class="playstore075" src="images/playstore.png"/>
+    </a>
+    <a class="button" href="fancade://fancade" target="_blank">
+     Open in app
+    </a>
+   </div>
+  </div>
+  <script src="js/firebase-app-compat.js">
+  </script>
+  <iframe name="__tcfapiLocator" style="display: none;">
+  </iframe>
+  <script src="js/firebase-analytics-compat.js">
+  </script>
+  <script src="js/firebase-auth-compat.js">
+  </script>
+  <script src="js/firebase-storage-compat.js">
+  </script>
+  <script src="js/firebase-remote-config-compat.js">
+  </script>
+  <script src="js/source_min.js" type="text/javascript">
+  </script>
+  <script src="js/index.js" type="text/javascript">
+  </script>
+  <div class="m8FXBR Q94dIO t_E9eW">
+   <div class="nAM_hf">
+    <div class="mRoqOt Q94dIO">
+     <div class="_p4ryH" style="width: 0%;">
+     </div>
+    </div>
+    <video id="pokiSDKVideoContainer" muted="muted" playsinline="playsinline">
+    </video>
+    <div class="qmpUYt" id="pokiSDKAdContainer">
+     <div style="position: absolute;">
+      <div style="display: none;">
+       <video playsinline="true" style="background-color: rgb(0, 0, 0); height: 100%; width: 100%; position: absolute; left: 0px; top: 0px;" title="Advertisement" webkit-playsinline="true">
+       </video>
+       <div style="position: absolute; width: 100%; height: 100%; left: 0px; top: 0px;">
+       </div>
+      </div>
+      <div style="display: none;">
+       <video playsinline="true" style="background-color: rgb(0, 0, 0); height: 100%; width: 100%; position: absolute; left: 0px; top: 0px;" title="Advertisement" webkit-playsinline="true">
+       </video>
+       <div style="position: absolute; width: 100%; height: 100%; left: 0px; top: 0px;">
+       </div>
+      </div>
+      <iframe allow="autoplay;attribution-reporting" allowfullscreen="" id="goog_898193854" src="https://imasdk.googleapis.com/js/core/bridge3.744.0_en.html#deid=%22%22&amp;eventfe_experiment_ids=%5B%5D&amp;fid=%22goog_898193854%22&amp;genotype_experiment_data=%7B%22experimentStateProto%22%3A%22%5B%5B%5B45713128%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C745150931%2Cnull%2C%5Bnull%2C1%5D%5D%2C%5Bnull%2C749060184%2Cnull%2C%5Bnull%2C128%5D%5D%2C%5B841585769%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45761044%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45722344%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45706017%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45740207%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45668885%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45685340%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45734716%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45735891%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45663239%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45715032%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45661356%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B839547366%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45676441%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45675307%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45675308%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45645574%2Cnull%2C%5B%5D%5D%2C%5B45688859%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45656766%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710689%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45710688%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45685601%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5Bnull%2C500%5D%5D%2C%5B45756824%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45747172%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B775241416%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107958%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45729602%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45658982%2Cnull%2Cnull%2C%5B%5D%5D%2C%5B45725657%2Cnull%2Cnull%2C%5B%5D%5D%5D%2C%5B%5B16%2C%5B%5B1%2C%5B%5B31089630%5D%2C%5B31089631%2C%5B%5B45668885%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1000%2C%5B%5B95332046%5D%5D%5D%2C%5Bnull%2C%5B%5B95332047%5D%5D%5D%2C%5B10%2C%5B%5B95338769%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C1%5D%5D%5D%5D%2C%5B95338770%2C%5B%5Bnull%2C45645574%2Cnull%2C%5Bnull%2C2%5D%5D%5D%5D%5D%5D%2C%5B50%2C%5B%5B95345206%5D%2C%5B95345207%2C%5B%5B45661356%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95351425%5D%2C%5B95351426%2C%5B%5B45676441%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B20%2C%5B%5B95356068%5D%2C%5B95356069%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5B%5D%5D%5D%5D%2C%5B95356070%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5B%5D%5D%5D%5D%2C%5B95356071%2C%5B%5B45685601%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5Bnull%2C45685602%2Cnull%2C%5Bnull%2C100%5D%5D%5D%5D%5D%5D%2C%5B1%2C%5B%5B95373378%2C%5B%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95373379%2C%5B%5B45747172%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107959%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B792614055%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B781107957%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95375930%5D%2C%5B95375931%2C%5B%5B45734716%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95376520%2C%5B%5B45734716%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45735891%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95378095%5D%2C%5B95378096%2C%5B%5B45740207%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5B10%2C%5B%5B95378629%5D%2C%5B95378630%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381582%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753603%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%2C%5B95381583%2C%5B%5B45729602%2Cnull%2Cnull%2C%5B1%5D%5D%2C%5B45753604%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%2C%5Bnull%2C%5B%5B95382403%5D%2C%5B95382404%2C%5B%5B45756824%2Cnull%2Cnull%2C%5B1%5D%5D%5D%5D%5D%5D%5D%5D%5D%2Cnull%2Cnull%2C%5Bnull%2C1000%2C1%2C1000%5D%5D%22%7D&amp;imalib_experiments=%5B44752711%2C95322027%2C95331589%2C95332046%5D&amp;is_eap_loader=false&amp;managed_js_experiment_id=0&amp;page_correlator=188385206910846&amp;pvsid=8573600602993295&amp;top_accessible_page_url=%22https%3A%2F%2Fplay.fancade.com%2F%22" style="border: 0px; opacity: 0; margin: 0px; padding: 0px; position: relative; color-scheme: light;" title="Advertisement">
+      </iframe>
+      <iframe style="visibility: hidden; width: 0px; height: 0px; position: absolute; left: 0px; top: 0px;" title="Advertisement">
+      </iframe>
+     </div>
+    </div>
+   </div>
+   <div class="FjjCJP" style="--dur: 2133ms;">
+    <div class="zANqA4">
+    </div>
+    <div class="HvnqCV IzVgTg">
+    </div>
+    <div class="HvnqCV GZhz6A">
+    </div>
+    <div class="HvnqCV EZrx7j">
+    </div>
+    <div class="HvnqCV bjjAlE">
+    </div>
+    <div class="HvnqCV gS0QSy">
+    </div>
+    <div class="IaCzLs">
+    </div>
+    <div class="c_zPyG">
+    </div>
+    <svg class="GsO7De" version="1.1" viewbox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+     <path class="bg" d="M20,0h210v30H20V0ZM30,30h10v30h-10v-30ZM210,30h10v30h-10v-30ZM40,60h10v10h-10v-10ZM200,60h10v10h-10v-10ZM50,70h10v10h-10v-10ZM190,70h10v10h-10v-10ZM60,80h10v10h-10v-10ZM180,80h10v10h-10v-10ZM70,90h10v10h-10v-10ZM170,90h10v10h-10v-10ZM80,100h10v10h-10v-10ZM160,100h10v10h-10v-10ZM90,110h10v30h-10v-30ZM150,110h10v30h-10v-30ZM80,140h10v10h-10v-10ZM160,140h10v10h-10v-10ZM70,150h10v10h-10v-10ZM170,150h10v10h-10v-10ZM60,160h10v10h-10v-10ZM180,160h10v10h-10v-10ZM50,170h10v10h-10v-10ZM190,170h10v10h-10v-10ZM40,180h10v10h-10v-10ZM200,180h10v10h-10v-10ZM30,190h10v60h-10v-60ZM210,190h10v60h-10v-60ZM20,220h10v30h-10v-30ZM40,220h170v30H40v-30ZM220,220h10v30h-10v-30Z">
+     </path>
+     <path class="frame4" d="M110,130h30v80h-30v-80ZM100,140h10v70h-10v-70ZM140,140h10v70h-10v-70ZM90,150h10v60h-10v-60ZM150,150h10v60h-10v-60ZM80,160h10v50h-10v-50ZM160,160h10v50h-10v-50ZM70,170h10v40h-10v-40ZM170,170h10v40h-10v-40ZM60,180h10v30h-10v-30ZM180,180h10v30h-10v-30ZM50,190h10v20h-10v-20ZM190,190h10v20h-10v-20Z">
+     </path>
+     <path class="frame3" d="M80,80h30v10h-30v-10ZM140,80h30v10h-30v-10ZM90,90h70v10h-70v-10ZM100,100h50v10h-50v-10ZM110,110h30v30h-30v-30ZM120,150h10v10h-10v-10ZM90,180h70v30h-70v-30ZM70,190h20v20h-20v-20ZM160,190h20v20h-20v-20ZM50,200h20v10h-20v-10ZM180,200h20v10h-20v-10Z">
+     </path>
+     <path class="frame2" d="M60,60h30v10h-30v-10ZM160,60h30v10h-30v-10ZM70,70h110v10h-110v-10ZM80,80h90v10h-90v-10ZM90,90h70v10h-70v-10ZM100,100h50v10h-50v-10ZM110,110h30v30h-30v-30ZM120,140h10v10h-10v-10ZM120,170h10v10h-10v-10ZM70,190h110v20h-110v-20ZM60,200h10v10h-10v-10ZM180,200h10v10h-10v-10Z">
+     </path>
+     <g class="frame1">
+      <rect height="20" width="150" x="50" y="40">
+      </rect>
+      <rect height="10" width="130" x="60" y="60">
+      </rect>
+      <rect height="10" width="110" x="70" y="70">
+      </rect>
+      <rect height="10" width="90" x="80" y="80">
+      </rect>
+      <rect height="10" width="70" x="90" y="90">
+      </rect>
+      <rect height="10" width="50" x="100" y="100">
+      </rect>
+      <rect height="10" width="30" x="110" y="110">
+      </rect>
+     </g>
+    </svg>
+    <svg class="khQs_o" version="1.1" viewbox="0 0 250 250" xmlns="http://www.w3.org/2000/svg">
+     <g class="frame3">
+      <path d="M115,10v70h-60v-10h50V10h-10v10h-10v10h-10v10h-10v10h-10v10h-10v180h160V10h-90ZM85,90v10h10v-10h10v10h-10v10h10v10h-10v-10h-10v10h-10v-10h10v-10h-10v-10h10ZM185,160h-10v-10h-10v10h-10v-10h-10v40h-10v10h-30v-10h-10v-40h-10v10h-10v-10h10v-10h10v10h10v-10h10v10h10v-10h10v10h10v-10h10v10h10v-10h10v10h10v10ZM175,100h-10v10h10v10h-10v-10h-10v10h-10v-10h10v-10h-10v-10h10v10h10v-10h10v10Z">
+      </path>
+      <path d="M125,150v30h-10v-30h-10v40h30v-40h-10Z">
+      </path>
+     </g>
+     <path class="frame2" d="M115,10v70h-60v-10h50V10h-10v10h-10v10h-10v10h-10v10h-10v10h-10v180h160V10h-90ZM105,100v10h-30v-10h30ZM175,170h-10v-10h-10v-10h-60v10h-10v10h-10v-10h10v-10h10v-10h60v10h10v10h10v10ZM175,110h-30v-10h30v10Z">
+     </path>
+     <path class="frame1" d="M115,10v70h-60v-10h50V10h-10v10h-10v10h-10v10h-10v10h-10v10h-10v180h160V10h-90ZM95,90v30h-10v-30h10ZM175,170h-10v-10h-10v-10h-60v10h-10v10h-10v-10h10v-10h10v-10h60v10h10v10h10v10ZM165,120h-10v-30h10v30Z">
+     </path>
+    </svg>
+   </div>
+   <div class="LI2Nug Q94dIO">
+   </div>
+   <div class="PBq_cb Q94dIO">
+    <div class="o_W9J9">
+    </div>
+    <div class="qQtYdx">
+    </div>
+   </div>
+  </div>
+  <iframe frameborder="0" height="0" id="1c861c5538bba3" marginheight="0" marginwidth="0" name="__pb_locator__" scrolling="no" src="about:blank" style="display: none; height: 0px; width: 0px; border: 0px;" width="0">
+  </iframe>
+ </body>
+</html>
